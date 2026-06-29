@@ -1,0 +1,6 @@
+{
+  "name": "Community Issue Reporter",
+  "description": "An application for citizens to report local issues, validate them, and track their resolution status transparently.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
